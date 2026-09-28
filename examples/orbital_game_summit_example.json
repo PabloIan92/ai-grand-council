@@ -1,0 +1,30 @@
+{
+  "summit_name": "ORBITAL Game Design Pivot",
+  "version": "1.0",
+  "council_verdicts": {
+    "kimi": {
+      "role": "The Poet & Bard",
+      "verdict": "Juro tejer la luz donde el vacío reina, y nombrar cada estrella como quien nombra a un hijo. Que mis manos sean el puente entre la nada y el brillo, y mi silencio, el altar donde danzan las órbitas."
+    },
+    "nemotron": {
+      "role": "The Physicist",
+      "verdict": "1. Completitud informacional perfecta: 49 celdas x 4 orientaciones = espacio de estados observable sin entropía oculta. Función de transición biyectiva. 2. Grupo de simetrías cerrado D4: Los deflectores de 45° y 135° generan el grupo diedral D4. 3. Complejidad PSPACE-completa resoluble en profundidad acotada."
+    },
+    "muse_spark": {
+      "role": "The Art Director",
+      "verdict": "Negro espacial absoluto como base OLED con acentos neón cian cuántico #00F0FF y magenta de fusión #FF2BD6 para un contraste infinito. Cristal cuántico con refracción volumétrica y partículas estelares HDR."
+    },
+    "space_bunny": {
+      "role": "The Game Feel Maestro",
+      "verdict": "El haz impacta y el objetivo estalla en un estallido de luz eufórico: vibración háptica de 45 ms al reflejar, onda expansiva luminosa y la adicción instantánea de ejecutar la siguiente trayectoria."
+    },
+    "mimo": {
+      "role": "The UX Minimalist",
+      "verdict": "Regla 1: Jerarquía por contraste, no por elementos: un solo punto focal luminoso activo sobre fondo casi negro. Regla 2: Iconos universales con feedback táctil y visual en <100 ms. Cero tutoriales de texto aburridos."
+    },
+    "big_pickle": {
+      "role": "The Devil's Advocate",
+      "verdict": "1. Evitar el laberinto por accidente: Cada grid de 7x7 debe tener al menos un punto de inflexión real que solo funciona si ya viste la estructura, no la fuerza bruta. 2. La dificultad debe ser por intelecto, no por desgaste."
+    }
+  }
+}
