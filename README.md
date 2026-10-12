@@ -114,6 +114,14 @@ git clone https://github.com/PabloIan92/ai-grand-council.git ~/.agents/skills/ai
 
 ---
 
+## 💎 Producción en Vivo: Suite de Agentes Especialistas en Poe
+
+Como caso de uso insignia de monetización y arquitectura multi-agente, el AI Grand Council diseñó y desplegó la **[Poe AI Specialist Agents Suite](https://github.com/PabloIan92/poe-specialist-agents-suite)**:
+* 12 Agentes autónomos activos 24/7 en Quora/Poe para revisión de código, auditoría de Smart Contracts Web3, valuación financiera DCF, contratos legales y copywriting de conversión.
+* Repositorio oficial y directorio de bots en vivo: [`PabloIan92/poe-specialist-agents-suite`](https://github.com/PabloIan92/poe-specialist-agents-suite).
+
+---
+
 ## 📜 Licencia
 
 Publicado bajo la licencia de código abierto **MIT**. Creado por [Pablo Ian (PabloIan92)](https://github.com/PabloIan92) junto a **Antigravity**. Libre para uso personal, comercial y educativo.
