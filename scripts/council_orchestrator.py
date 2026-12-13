@@ -109,11 +109,11 @@ class GrandCouncil:
     def query_opencode(self, prompt: str, model: str) -> str:
         try:
             p = subprocess.Popen(
-                f'opencode run -m "{model}" --pure',
+                ["opencode", "run", "-m", model],
                 stdin=subprocess.PIPE,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
-                shell=True,
+                shell=False,
                 text=True,
                 encoding="utf-8",
                 errors="replace"
